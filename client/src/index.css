@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.body_container {
+  max-width: 96rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  min-height: calc(100vh - 4rem);
+}
+
+/* Common text styles */
+.text-heading-primary {
+  @apply text-2xl font-semibold text-slate-900 dark:text-slate-100;
+}
+
+.text-body {
+  @apply text-sm text-slate-500 dark:text-slate-400;
+}
+
+.text-body-secondary {
+  @apply text-xs text-slate-400 dark:text-slate-500;
+}
+
+.text-label {
+  @apply text-sm font-medium text-slate-700 dark:text-slate-300;
+}
+
+.text-muted {
+  @apply text-slate-600 dark:text-slate-400;
+}
+
+.text-title {
+  @apply truncate font-medium text-slate-900 dark:text-slate-100;
+}
+
+

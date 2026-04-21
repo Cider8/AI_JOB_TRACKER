@@ -1,0 +1,8 @@
+.job-card {
+  transform: var(--drag-transform, none);
+  will-change: transform, opacity;
+}
+
+.job-card.dragging {
+  opacity: 0.5;
+}
