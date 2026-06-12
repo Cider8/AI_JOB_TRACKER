@@ -1,3 +1,5 @@
+@reference "tailwindcss";
+
 .navbar {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -7,4 +9,48 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
+}
+
+.navbar-header {
+  @apply mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3;
+}
+
+.navbar-brand {
+  @apply flex items-center gap-6;
+}
+
+.navbar-logo {
+  @apply text-lg font-semibold text-violet-600 dark:text-violet-400;
+}
+
+.navbar-nav {
+  @apply flex flex-wrap gap-1;
+}
+
+.navbar-link {
+  @apply rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800;
+}
+
+.navbar-link-active {
+  @apply bg-violet-600 text-white;
+}
+
+.navbar-user {
+  @apply hidden text-sm text-slate-600 sm:inline dark:text-slate-400;
+}
+
+.navbar-logout {
+  @apply rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800;
+}
+
+.navbar-auth {
+  @apply flex items-center gap-3;
+}
+
+.navbar-login {
+  @apply rounded-lg bg-violet-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-violet-700;
+}
+
+.navbar-register {
+  @apply rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800;
 }

@@ -1,0 +1,17 @@
+@reference "tailwindcss";
+
+.modal-backdrop {
+  @apply fixed inset-0 z-50 flex items-center justify-center bg-black/50;
+}
+
+.modal-content {
+  @apply relative max-w-md w-full mx-4 bg-white dark:bg-slate-900 rounded-2xl shadow-xl;
+}
+
+.modal-close-button {
+  @apply absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200;
+}
+
+.modal-body {
+  @apply p-6;
+}

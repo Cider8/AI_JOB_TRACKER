@@ -1,5 +1,4 @@
 .job-card {
-  transform: var(--drag-transform, none);
   will-change: transform, opacity;
 }
 

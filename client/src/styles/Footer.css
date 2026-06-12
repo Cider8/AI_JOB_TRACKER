@@ -1,0 +1,29 @@
+@reference "tailwindcss";
+
+.footer {
+  @apply bg-slate-100 dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700;
+}
+
+.footer-content {
+  @apply max-w-6xl mx-auto px-4 py-6;
+}
+
+.footer-main {
+  @apply flex flex-col md:flex-row justify-between items-center;
+}
+
+.footer-left {
+  @apply mb-4 md:mb-0;
+}
+
+.footer-copyright {
+  @apply text-slate-600 dark:text-slate-400 text-sm;
+}
+
+.footer-links {
+  @apply flex space-x-6;
+}
+
+.footer-link {
+  @apply text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 text-sm transition-colors;
+}

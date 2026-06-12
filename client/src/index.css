@@ -41,4 +41,9 @@ body {
   @apply truncate font-medium text-slate-900 dark:text-slate-100;
 }
 
+/* Modal styles */
+.modal-open {
+  overflow: hidden;
+}
+
 
